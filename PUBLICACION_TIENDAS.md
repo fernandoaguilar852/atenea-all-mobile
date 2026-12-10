@@ -102,7 +102,7 @@ QUÉ PUEDES HACER
 IMPORTANTE
 Esta aplicación está pensada para negocios que ya cuentan con una cuenta ATENEA. Tu administrador te entrega las credenciales de acceso.
 
-Soporte: [correo o URL de soporte]
+Soporte: comercial@hidrasoft.com.co · https://www.hidrasoft.com.co/
 ```
 
 **Palabras clave (máx. 100):**
